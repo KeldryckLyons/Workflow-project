@@ -1,15 +1,17 @@
 // IDE and VCS workflow project.cpp
-// This program displays my initials.
+// This program displays my name, address, and phonenumber.
 
 #include <iostream>
 using namespace std;
 int main() {
-    char first, middle, last;
-    // stored my initials in the variables
-    first = 'K';
-    middle = 'J';
-    last = 'L';
-    cout << first << middle << last << endl;
+    string name, address, phonenumber;
+    // stored my information in the variables
+    name = "Keldryck Lyons";
+    address = "970 Marcus Dr.";
+    phonenumber = "757-450-2261";
+    cout << name << endl;
+    cout << address << endl;
+    cout << phonenumber << endl;
     return 0;
 
 }
